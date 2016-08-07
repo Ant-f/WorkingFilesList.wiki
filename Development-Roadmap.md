@@ -9,5 +9,5 @@ Highlight active document in list | 0.2
 Group list items by project | 0.2
 Sort option: project alphabetical | 0.2
 Sort option: reverse project alphabetical | 0.2
-Recently-used list item highlighting | ?
-Associating projects using colour | ?
+Display recently-used list item order | 0.3
+Associating projects using colour | 0.3
