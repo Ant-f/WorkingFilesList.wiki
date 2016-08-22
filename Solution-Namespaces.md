@@ -24,7 +24,7 @@
 
     * **WorkingFilesList.ToolWindow.Design.DesignTimeData**
 
-      Data that is used (only) at design time within the Visual Studio XAML designer, to aid the layout.design process.
+      Data that is used (only) at design time within the Visual Studio XAML designer, to aid the layout/design process.
 
   * **WorkingFilesList.ToolWindow.Factory**
 
@@ -40,11 +40,11 @@
 
     * **WorkingFilesList.ToolWindow.Model.SortOption**
 
-      Data model classes representing the user-selectable options for sorting.ordering the files displayed within the tool window.
+      Data model classes representing the user-selectable options for sorting/ordering the files displayed within the tool window.
 
   * **WorkingFilesList.ToolWindow.Repository**
 
-    Repositories for retrieving.storing settings made within the tool window.
+    Repositories for retrieving/storing settings made within the tool window.
 
   * **WorkingFilesList.ToolWindow.Service**
 
@@ -52,7 +52,7 @@
 
     * **WorkingFilesList.ToolWindow.Service.EventRelay**
 
-      Services that subscribe to events from the Visual Studio extensibility model, and invoke methods on relevant services.view model objects with the received event data when raised.
+      Services that subscribe to events from the Visual Studio extensibility model, and invoke methods on relevant services/view model objects with the received event data when raised.
 
     * **WorkingFilesList.ToolWindow.Service.Locator**
 
@@ -72,11 +72,11 @@
 
     * **WorkingFilesList.ToolWindow.View.Converter**
 
-      Implementations of `System.Windows.Data.IValueConverter` used in the View layer to convert data when data binding.
+      Implementations of `System.Windows.Data.IValueConverter` used in the View layer to convert data in data bindings.
 
     * **WorkingFilesList.ToolWindow.View.Icon**
 
-      Icons used on buttons on the tool window.
+      Icons used on buttons in the tool window.
 
     * **WorkingFilesList.ToolWindow.View.Theme**
 
@@ -84,16 +84,16 @@
 
   * **WorkingFilesList.ToolWindow.ViewModel**
 
-    View model classes that views can data bind to; classes may or may not contain state.
+    View model classes for data bind within the View layer; classes may or may not contain state.
 
     * **WorkingFilesList.ToolWindow.ViewModel.Command**
 
-      Implementations of `System.Windows.Input.ICommand` that views can data bind to.
+      Implementations of `System.Windows.Input.ICommand` for data binding from the view layer.
 
     * **WorkingFilesList.ToolWindow.ViewModel.UserPreference**
 
-      View model classes to related to and representing user preferences within the tool window, e.g. sorting order of files open for editing, whether or not to associate projects with colours, etc.
+      View model classes related to and representing user preferences within the tool window, e.g. sorting-order of files that are open for editing; whether or not to associate projects with colours, etc.
 
       * **WorkingFilesList.ToolWindow.ViewModel.UserPreference.UpdateReaction**
 
-        Classes containing logic to be run in reaction to updating specific user preferences.
+        Classes containing logic to be run as a reaction to updating specific user preferences.
