@@ -4,7 +4,11 @@
 
   * **WorkingFilesList.Ioc**
 
-    Ninject modules specifying bindings for interfaces and implementations within the `WorkingFilesList.ToolWindow` project.
+    IoC related files, exclusive of the modules themselves.
+
+    * **WorkingFilesList.Ioc.Modules**
+
+      Ninject modules specifying bindings for interfaces and implementations within the `WorkingFilesList.ToolWindow` project.
 
   * **WorkingFilesList.Resources**
 
