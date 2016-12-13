@@ -1,33 +1,31 @@
 # Solution Overview
-There are four projects in the solution: two contain application logic; each of these has its own project containing tests. The layouts of the test projects follow the structure of the project they test, making it easier to find tests
-for any given class.
+The application logic in the solution is contained in four projects, described below.
 
 * _WorkingFilesList_
 
-  This contains code and resources to support and integrate the tool window (the code for which is in `WorkingFilesList.ToolWindow`) as a Visual Studio extension, including the package icon and preview image, VSIX manifest, as well as IoC bindings.
+  Code and resources to support and integrate the tool window and additional `Tools -> Options` page as a Visual Studio extension, including the package icon and preview image, VSIX manifest, as well as IoC bindings.
 
-* _WorkingFilesList.Test_
+* _WorkingFilesList.Core_
 
-  Tests for `WorkingFilesList`.
+  Classes and interfaces used by both the tool window, and the Options page.
  
 * _WorkingFilesList.ToolWindow_
 
-  This contains the UI declarations, resources, and logic for the tool window
-itself.
+  UI declarations, resources, and logic for the tool window itself.
 
-* _WorkingFilesList.ToolWindow.Test_
+* _WorkingFilesList.OptionsDialoguePage_
 
-  Tests for `WorkingFilesList.ToolWindow`.
+  UI declarations, resources, and logic for the page that is added to the Visual Studio `Tools -> Options` dialogue.
 
-The remainder of this page describes `WorkingFilesList.ToolWindow`
+Each has its own tests project with the same name, but with a `.Test` suffix. The layouts of the tests projects follow the structure of the project they test, making it easier to find tests for any given class. The remainder of this page describes `WorkingFilesList.ToolWindow`
 
-# _WorkingFilesList.ToolWindow_ Architecture
-The architecture of the tool window follows the MVVM pattern. Broadly speaking the `View` and [`Model`](https://github.com/Ant-f/WorkingFilesList/wiki/Class-Diagrams#models) folders correspond with the respective MVVM layers, with the remaining folders corresponding to the view model layer; custom controls (e.g.
+# Architecture Overview
+The overall architecture used within the solution follows the MVVM pattern. Broadly speaking the `View` and [`Model`](https://github.com/Ant-f/WorkingFilesList/wiki/Class-Diagrams#models) folders correspond with the respective MVVM layers, with the remaining folders corresponding to the view model layer; custom controls (e.g.
 [NumericUpDown](https://github.com/Ant-f/WorkingFilesList/wiki/Class-Diagrams#numericupdown-control)
-are located in the view layer. The `Design` folder contain files useful during development, and the `Interface` folder contains the interfaces used within the project: to promote loose coupling (through IoC) and testability, many of the classes implement an interface.
+are in the view layer. The `Interface` folders contain interfaces used throughout the various projects: to promote loose coupling (through IoC) and testability, many of the classes implement an interface. The `DesignTimeData` folder in `WorkingFilesList.ToolWindow` contains files useful during development
 
-## View Models
-In order to minimise the responsibilities of each class, the conceptual view model of the tool window has been broken into smaller separate classes; a service locator class was created to facilitate view model assignment through
+## Composite View Models
+To minimise the responsibilities of each class, the conceptual view model of the tool window has been broken into smaller separate classes; a service locator class was created to facilitate view model assignment through
 XAML. Image 1 illustrates the concept of using multiple objects as part of the whole view model.
 
 ![alt text](https://github.com/Ant-f/WorkingFilesList/blob/master/Documentation/UIViewModel.png "Image 1: the view model of the tool window consists of multiple objects")
