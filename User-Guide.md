@@ -14,6 +14,8 @@ The main area (A) of the tool window displays a list of every file that is open 
 
   * _Hover_ the mouse over an item to show its full name in the tool tip.
 
+  * _Right-clicking_ on an item opens its `-tests` file (e.g. `MyFile.cs` => `MyFileTests.cs`)  
+
 The controls at the top of the window allow sorting and grouping.
 
   1. **Project Name Sort**: applied sort for each file’s containing project.
