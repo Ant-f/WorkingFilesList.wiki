@@ -28,7 +28,7 @@ are in the view layer. The `Interface` folders contain interfaces used throughou
 To minimise the responsibilities of each class, the conceptual view model of the tool window has been broken into smaller separate classes; a service locator class was created to facilitate view model assignment through
 XAML. Image 1 illustrates the concept of using multiple objects as part of the whole view model.
 
-![alt text](https://github.com/Ant-f/WorkingFilesList/blob/master/Documentation/UIViewModel.png "Image 1: the view model of the tool window consists of multiple objects")
+![alt text](https://github.com/Ant-f/WorkingFilesList/blob/master/Documentation/ui_view_model.png "Image 1: the view model of the tool window consists of multiple objects")
 
 **Image 1: The view model of the tool window consists of multiple objects**
 
