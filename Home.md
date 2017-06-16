@@ -4,3 +4,12 @@ Working Files List is a Visual Studio 2015/2017 extension. It adds a tool window
 * _Showing a truncated version of the file name_, meaning it might not be possible to know exactly which file it refers to at a glance.
 
 This extension adds a floating/dockable tool window that shows a vertically stacked list of open files.
+
+# Features
+* Sort by document project name
+* Sort by document name/recently used order
+* Group by project
+* Automatically assign list entry colours based on project
+* Optionally show parent directories names for each open document
+* File type icons
+* Ability to pin files
